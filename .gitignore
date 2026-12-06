@@ -1,0 +1,16 @@
+# Credentials
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Java / Maven
+**/target/
+*.class
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
